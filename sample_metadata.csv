@@ -1,4 +1,4 @@
-sample,batch,sample_number,well,plate_row,plate_col,sample_type,chl,value_1,value_2,treatment,replicate
+sample,batch,sample_number,well,plate_row,plate_col,sample_type,chl,A_add,I_add,treatment,replicate
 B1_01_A01,B1,1,A01,A,1,T0,CHL+,,,T0,1
 B1_02_A02,B1,2,A02,A,2,T0,CHL+,,,T0,2
 B1_03_A03,B1,3,A03,A,3,T0,CHL+,,,T0,3
